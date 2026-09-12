@@ -1,0 +1,182 @@
+ Density Matrix Downfolding from CASCI/DMRG
+               Version 1.99
+      Written by David W.O. de Sousa; 2026 modifications by Wyatt Gibbs
+ The Pennsylvania State University, 2023-2026
+
+ Program Parameters
+ ==================
+ Number of orbitals in active space:          20
+ Scanned spin states:                         [9, 7, 5, 3, 1]
+ Number of eigenstates per spin state:        30
+ Number of non-eigenstates per eigenstate:    0
+ Standard deviation of CI coeffs:             [1.0]
+ Total number of points:                      150
+ Tolerance factor of descriptor assessment:   2.0%
+
+ Low-energy space energy window:              0.000 - 10.000 eV
+ Parameters in the effective model:           ['J', 'tsFeFe1', 'tsFeFe2', 'tpFeFe', 'tsFeS', 'tpFeS', 'Up', 'Ud', 'Vs', 'Vp', 'espS', 'eppS', 'edxy', 'edz2', 'edp', 'edx2y2']
+
+ I/O Parameters
+ ==============
+ Read inputs from directory:                  ./inputdata
+
+ Write outputs to directory:                  ./output
+
+ Load Data
+ =========
+
+ Loading calculation files for spin = 9...
+ Reading descriptors from file...
+
+ Loading calculation files for spin = 7...
+ Reading descriptors from file...
+
+ Loading calculation files for spin = 5...
+ Reading descriptors from file...
+
+ Loading calculation files for spin = 3...
+ Reading descriptors from file...
+
+ Loading calculation files for spin = 1...
+ Reading descriptors from file...
+
+ Assess Data
+ ===========
+ Assessing descriptors...
+ Points rettained after assessment : 150
+
+ Correlation between parameters:
+         J   vs. tsFeFe1 : R^2 = 0.753605
+         J   vs. tsFeFe2 : R^2 = 0.033571
+         J   vs. tpFeFe : R^2 = 0.149890
+         J   vs. tsFeS : R^2 = 0.000708
+         J   vs. tpFeS : R^2 = 0.051559
+         J   vs. Up  : R^2 = 0.021051
+         J   vs. Ud  : R^2 = 0.000123
+         J   vs. Vs  : R^2 = 0.001738
+         J   vs. Vp  : R^2 = 0.001370
+         J   vs. espS : R^2 = 0.016780
+         J   vs. eppS : R^2 = 0.018291
+         J   vs. edxy : R^2 = 0.018370
+         J   vs. edz2 : R^2 = 0.000499
+         J   vs. edp : R^2 = 0.000626
+         J   vs. edx2y2 : R^2 = 0.002288
+         tsFeFe1 vs. tsFeFe2 : R^2 = 0.041999
+         tsFeFe1 vs. tpFeFe : R^2 = 0.146746
+         tsFeFe1 vs. tsFeS : R^2 = 0.021867
+         tsFeFe1 vs. tpFeS : R^2 = 0.064061
+         tsFeFe1 vs. Up  : R^2 = 0.083830
+         tsFeFe1 vs. Ud  : R^2 = 0.020471
+         tsFeFe1 vs. Vs  : R^2 = 0.005064
+         tsFeFe1 vs. Vp  : R^2 = 0.009340
+         tsFeFe1 vs. espS : R^2 = 0.087138
+         tsFeFe1 vs. eppS : R^2 = 0.086043
+         tsFeFe1 vs. edxy : R^2 = 0.000172
+         tsFeFe1 vs. edz2 : R^2 = 0.000001
+         tsFeFe1 vs. edp : R^2 = 0.001351
+         tsFeFe1 vs. edx2y2 : R^2 = 0.003673
+         tsFeFe2 vs. tpFeFe : R^2 = 0.000039
+         tsFeFe2 vs. tsFeS : R^2 = 0.010286
+         tsFeFe2 vs. tpFeS : R^2 = 0.013726
+         tsFeFe2 vs. Up  : R^2 = 0.006061
+         tsFeFe2 vs. Ud  : R^2 = 0.002194
+         tsFeFe2 vs. Vs  : R^2 = 0.000016
+         tsFeFe2 vs. Vp  : R^2 = 0.000560
+         tsFeFe2 vs. espS : R^2 = 0.003717
+         tsFeFe2 vs. eppS : R^2 = 0.004854
+         tsFeFe2 vs. edxy : R^2 = 0.000035
+         tsFeFe2 vs. edz2 : R^2 = 0.000708
+         tsFeFe2 vs. edp : R^2 = 0.000145
+         tsFeFe2 vs. edx2y2 : R^2 = 0.000031
+         tpFeFe vs. tsFeS : R^2 = 0.069453
+         tpFeFe vs. tpFeS : R^2 = 0.011112
+         tpFeFe vs. Up  : R^2 = 0.088950
+         tpFeFe vs. Ud  : R^2 = 0.046733
+         tpFeFe vs. Vs  : R^2 = 0.010188
+         tpFeFe vs. Vp  : R^2 = 0.011720
+         tpFeFe vs. espS : R^2 = 0.067753
+         tpFeFe vs. eppS : R^2 = 0.079354
+         tpFeFe vs. edxy : R^2 = 0.000512
+         tpFeFe vs. edz2 : R^2 = 0.000600
+         tpFeFe vs. edp : R^2 = 0.002346
+         tpFeFe vs. edx2y2 : R^2 = 0.008348
+         tsFeS vs. tpFeS : R^2 = 0.022587
+         tsFeS vs. Up  : R^2 = 0.328171
+         tsFeS vs. Ud  : R^2 = 0.333005
+         tsFeS vs. Vs  : R^2 = 0.477661
+         tsFeS vs. Vp  : R^2 = 0.249117
+         tsFeS vs. espS : R^2 = 0.355052
+         tsFeS vs. eppS : R^2 = 0.354007
+         tsFeS vs. edxy : R^2 = 0.000930
+         tsFeS vs. edz2 : R^2 = 0.051025
+         tsFeS vs. edp : R^2 = 0.177759
+         tsFeS vs. edx2y2 : R^2 = 0.464349
+         tpFeS vs. Up  : R^2 = 0.370741
+         tpFeS vs. Ud  : R^2 = 0.247839
+         tpFeS vs. Vs  : R^2 = 0.076151
+         tpFeS vs. Vp  : R^2 = 0.131644
+         tpFeS vs. espS : R^2 = 0.348312
+         tpFeS vs. eppS : R^2 = 0.367313
+         tpFeS vs. edxy : R^2 = 0.002636
+         tpFeS vs. edz2 : R^2 = 0.003766
+         tpFeS vs. edp : R^2 = 0.075881
+         tpFeS vs. edx2y2 : R^2 = 0.064752
+         Up  vs. Ud  : R^2 = 0.884632
+         Up  vs. Vs  : R^2 = 0.205254
+         Up  vs. Vp  : R^2 = 0.453465
+         Up  vs. espS : R^2 = 0.879965
+         Up  vs. eppS : R^2 = 0.967204
+         Up  vs. edxy : R^2 = 0.001797
+         Up  vs. edz2 : R^2 = 0.055341
+         Up  vs. edp : R^2 = 0.260824
+         Up  vs. edx2y2 : R^2 = 0.176407
+         Ud  vs. Vs  : R^2 = 0.232475
+         Ud  vs. Vp  : R^2 = 0.558932
+         Ud  vs. espS : R^2 = 0.868499
+         Ud  vs. eppS : R^2 = 0.909139
+         Ud  vs. edxy : R^2 = 0.008815
+         Ud  vs. edz2 : R^2 = 0.102895
+         Ud  vs. edp : R^2 = 0.361616
+         Ud  vs. edx2y2 : R^2 = 0.202546
+         Vs  vs. Vp  : R^2 = 0.359382
+         Vs  vs. espS : R^2 = 0.342324
+         Vs  vs. eppS : R^2 = 0.279919
+         Vs  vs. edxy : R^2 = 0.021216
+         Vs  vs. edz2 : R^2 = 0.151109
+         Vs  vs. edp : R^2 = 0.316346
+         Vs  vs. edx2y2 : R^2 = 0.998358
+         Vp  vs. espS : R^2 = 0.596745
+         Vp  vs. eppS : R^2 = 0.543050
+         Vp  vs. edxy : R^2 = 0.036238
+         Vp  vs. edz2 : R^2 = 0.137591
+         Vp  vs. edp : R^2 = 0.937648
+         Vp  vs. edx2y2 : R^2 = 0.334158
+         espS vs. eppS : R^2 = 0.970664
+         espS vs. edxy : R^2 = 0.000001
+         espS vs. edz2 : R^2 = 0.024935
+         espS vs. edp : R^2 = 0.370403
+         espS vs. edx2y2 : R^2 = 0.304846
+         eppS vs. edxy : R^2 = 0.000542
+         eppS vs. edz2 : R^2 = 0.040473
+         eppS vs. edp : R^2 = 0.326373
+         eppS vs. edx2y2 : R^2 = 0.245571
+         edxy vs. edz2 : R^2 = 0.020667
+         edxy vs. edp : R^2 = 0.057590
+         edxy vs. edx2y2 : R^2 = 0.022820
+         edz2 vs. edp : R^2 = 0.150916
+         edz2 vs. edx2y2 : R^2 = 0.165507
+         edp vs. edx2y2 : R^2 = 0.300297
+
+ DMD Results
+ ===========
+ ['J', 'tsFeFe1', 'tsFeFe2', 'tpFeFe', 'tsFeS', 'tpFeS', 'Up', 'Ud', 'Vs', 'Vp', 'espS', 'eppS', 'edxy', 'edz2', 'edp', 'edx2y2']  = [-1.32733406e+02  1.20252765e+04  2.76481220e+03  1.99748296e+03
+  2.41764233e+03 -5.59198607e+02  2.05406144e+05 -8.80996809e+03
+  5.00442314e+03  2.81641235e+03 -3.84280189e+05 -3.48136389e+05
+  1.77184486e+05  1.73730470e+05  1.71496233e+05  1.53302664e+05] cm^-1
+
+ residue = [323.27710467] cm^-1
+ dE_max  = 4063.3611298533006 cm^-1
+ dE_rms  = 687.7553970901513 cm^-1
+ R^2     = 0.9471778300634599
+
+ Total calculation time: 0.5 seconds 
