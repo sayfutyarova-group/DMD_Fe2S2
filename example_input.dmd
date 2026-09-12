@@ -1,0 +1,30 @@
+# Example input for the 20-orbital reduced complex
+
+nspin    = 9,7,5,3,1 # list of scanned spin states 
+norb     = 20        # number of orbitals in active space
+nelec    = 31        # number of electrons in active space (default = norb)
+nroots   = 30        # number of roots (eigenstates) calculated in CASCI
+dmrg     = True      # Load DMRG calculations
+
+params  = "J,tsFeFe1,tsFeFe2,tpFeFe,tsFeS,tpFeS,Up,Ud,Vs,Vp,espS,eppS,edxy,edz2,edp,edx2y2"
+
+save    = True       # Save descriptors to files
+verbose = True       # Include standard output besides output file
+debug   = False      # save noneigenstates in a file
+textbox = True       # print parameters and results in the plot
+rel     = True       # work with relative energies
+unit    = cm         # unit (au,ha= hartree; ev,eV=electron-volt; cm=cm^-1)
+
+#fixed_pnames  =     # string list of fixed parameters
+#fixed_pvalues =     # list of fixed parameter values in hartree
+#nsamples = 0        # Number of non-eigenstates generated from each eigenstate
+#var     = 1.0       # Relative variation allowed in the CI coefficients of non-eigenstates
+#tr_tol  = 0.02      # Maximum relative error of 1-DM trace in each state 
+#cross   = False     # Generate non-diagonal terms of the non-eigenstates
+le_window = 10.0    # low-energy window in electron-volts
+
+# Paths and filenames do not accept whitespaces
+inputdir = ./inputdata # Path where input files (mf_{spin}.hdf40, mc, dm, etc. are located.
+#inputname = _10      # name suffix, for example mf_{spin}{inputname}.hdf5, dm1_S{spin}{inputname}.dat 
+outputdir = ./output     # Output files directory
+dmread = True
