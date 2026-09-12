@@ -2,7 +2,7 @@
 
 The code here is used to generate the data found in (PAPER LINK).
 
-The original DMD code written by David W.O. de Sousa is still available here: ()
+The original DMD code written by David W.O. de Sousa is still available here: (https://github.com/sayfutyarova-group/DMD)
 
 An example input file is provided "example_input.dmd".
 
