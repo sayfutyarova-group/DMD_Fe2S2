@@ -1,4 +1,4 @@
-# Updated DMD Used for [Fe2-S2] Modelling
+# Updated DMD Used for [2Fe-2S] Modelling
 
 The code here is used to generate the data found in (https://chemrxiv.org/doi/full/10.26434/chemrxiv.15008990/v1).
 
@@ -11,9 +11,7 @@ This code will be expanded on in the future. See the example inputs below.
 
 Usage:
 
-python3 dmd.py example_input.dmd
-
-Required input data (DMRG-CI output, 1- and 2-RDMs).
+"python3 dmd.py example_input.dmd"
 
 The matching pursuit scripts are also included.
 
