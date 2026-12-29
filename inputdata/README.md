@@ -1,6 +1,7 @@
 ### Required Input Data
 
-Here is the required form of ab initio input data for the DMD program.
-This is for the mixed valence (31e, 20o) active space.
+You would place the required *ab initio* data here.
 
-A Zenodo link will be provided in the future.
+One needs 1-RDMs and 2-RDMs and the *ab initio* energies. Presently, the DMD code accepts .dat files written directly from the PySCF output, and a .hdf5 file containing the energies.
+
+The RDMs are too large to be stored on GitHub. We have prepared some example outputs and will provide some external link here (...) with example input data at a later date.
